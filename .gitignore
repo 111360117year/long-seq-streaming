@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+cache/
+rot/
+clouds/
+results/
+data/
+repos/
+ckpt/
+*.npz
+*.pt
+*.ply

@@ -1,0 +1,9 @@
+numpy
+scipy
+torch
+gtsam
+pillow
+opencv-python
+# dataset preparation only
+rosbags
+pyyaml
